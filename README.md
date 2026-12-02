@@ -36,6 +36,6 @@ I am a **Graduate Student in Theoretical Physics** focusing on the intersection 
 ### 📊 GitHub Activity
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=oszavla&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oszavla&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="./generated/overview.svg" height="170" alt="GitHub Stats" />
+  <img src="./generated/languages.svg" height="170" alt="Top Languages" />
 </p>
